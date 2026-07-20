@@ -20,7 +20,7 @@
   "dependencies": {
     "@devvit/start": "0.13.7",
     "@devvit/web": "0.13.7",
-    "@fontsource/orbitron": "^5.2.8",
+    "@fontsource/orbitron": "^5.3.0",
     "@fontsource/space-mono": "^5.2.9",
     "@hono/node-server": "2.0.8",
     "devvit": "0.13.7",
