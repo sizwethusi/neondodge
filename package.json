@@ -24,7 +24,7 @@
     "@fontsource/space-mono": "^5.2.9",
     "@hono/node-server": "2.0.8",
     "devvit": "0.13.7",
-    "hono": "4.12.28",
+    "hono": "4.12.31",
     "phaser": "^4.2.1",
     "react": "19.2.7",
     "react-dom": "19.2.7",
